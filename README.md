@@ -2,7 +2,7 @@
 
 A desktop screensaver that renders live X/Twitter posts as a **split-flap departure board** or **Matrix digital rain**. Built with Tauri, Rust, and vanilla TypeScript.
 
-![fliptrix](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-blue) ![fliptrix](https://img.shields.io/badge/status-phase%207-green)
+![fliptrix](https://img.shields.io/badge/platform-Windows%20%7C%20Linux-blue) ![fliptrix](https://img.shields.io/badge/status-phase%207-green) [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 
 ## Modes
 
@@ -82,4 +82,4 @@ Each binary displays its source commit hash in Settings (next to the app title).
 
 ## License
 
-MIT License — see [LICENSE](LICENSE) for details.
+MITNC-1.0 (MIT + NO CLAUDE) — see [LICENSE](LICENSE) for details.

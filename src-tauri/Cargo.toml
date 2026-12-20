@@ -3,7 +3,7 @@ name = "fliptrix"
 version = "1.1.0"
 description = "A user-space fake screensaver prototype built with Tauri"
 authors = ["markus"]
-license = "MIT"
+license-file = "LICENSE"
 edition = "2021"
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
